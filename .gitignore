@@ -1,0 +1,17 @@
+# Database config (contains credentials)
+db_connect.php
+
+# Uploaded files / temp data
+uploads/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+
+# XAMPP / server files
+New folder/
